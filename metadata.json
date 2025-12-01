@@ -1,0 +1,5 @@
+{
+  "name": "OsMak MAIFIP Dashboard",
+  "description": "A comprehensive dashboard for monitoring DOH MAIFIP utilization at Ospital ng Makati, featuring interactive charts and real-time Google Sheets data integration.",
+  "requestFramePermissions": []
+}
